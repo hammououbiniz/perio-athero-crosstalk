@@ -3,3 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.parquet
 .Rproj.user/
+Untitled*.ipynb
+docs/refs/*.pdf
