@@ -1,0 +1,6 @@
+"run","n_samples","beta","R2","n_modules","n_grey","best_module","best_r","n_key","BTK_module","BTK_MM","ITGAL_module","ITGAL_MM"
+"GSE28829",29,18,0.85,6,2094,"turquoise",0.75,482,"turquoise",0.807,"turquoise",0.797
+"GSE28829_noout",27,10,0.87,17,186,"brown",0.79,730,"brown",0.89,"brown",0.876
+"GSE28829_b12",29,12,0.84,9,667,"blue",0.75,464,"blue",0.793,"blue",0.788
+"GSE20129",119,7,0.87,15,410,"blue",0.23,0,"yellow",0.391,"purple",0.676
+"GSE20129_noout",117,6,0.86,16,296,"pink",-0.22,0,"turquoise",0.356,"magenta",0.696
